@@ -3,9 +3,12 @@ Welcome to the core wiki!
 ## APIS
 
 ### get_metrics:
-#### method--> GET
-#### endpoint--> http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com/get_metric
-#### Params--> userid, start_timestamp, end_timestamp, metric_label
+#### method
+GET
+#### endpoint
+http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com/get_metric
+#### Params
+userid, start_timestamp, end_timestamp, metric_label
 
 Examples
 
@@ -17,9 +20,12 @@ Examples
 
 
 ### get_max_metrics:
-#### method--> GET
-#### endpoint--> http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com/get_max_metric
-#### Params--> userid, start_timestamp, end_timestamp, metric_label
+#### method
+GET
+#### endpoint
+http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com/get_max_metric
+#### Params
+userid, start_timestamp, end_timestamp, metric_label
 
 Examples
 
