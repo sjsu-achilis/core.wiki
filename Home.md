@@ -10,7 +10,7 @@ http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com/get_metric
 #### Params
 userid, start_timestamp, end_timestamp, metric_label
 
-####Examples
+#### Examples
 
     1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com/get_metric?userid=2134225533&start_timestamp=2018-08-01&end_timestamp=2018-08-05&metric_label=steps
 
@@ -27,7 +27,7 @@ http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com/get_max_metric
 #### Params
 userid, start_timestamp, end_timestamp, metric_label
 
-####Examples
+#### Examples
 
     1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com/get_max_metric?userid=2134225533&start_timestamp=2018-08-01&end_timestamp=2018-08-05&metric_label=heart_rate
 
