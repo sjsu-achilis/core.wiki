@@ -5,7 +5,7 @@ Welcome to the core wiki!
 ## endpoint
 http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000
 
-## get_metrics:
+## /get_metrics
 #### method
 GET
 #### Params
@@ -23,11 +23,9 @@ userid, start_timestamp, end_timestamp, metric_label
 
 Note: When calling in a compose infrastructure use `achcore` instead of `ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000`
 
-## get_max_metrics:
+## /get_max_metrics:
 #### method
 GET
-#### endpoint
-http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_max_metric
 #### Params
 userid, start_timestamp, end_timestamp, metric_label
 
@@ -36,10 +34,12 @@ userid, start_timestamp, end_timestamp, metric_label
     1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_max_metric?userid=2134225533&start_timestamp=2018-08-01&end_timestamp=2018-08-05&metric_label=heart_rate
 
 
-## questionires:
+## /get_questions
 #### Examples GET
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_questions
 
+
+## /save_response
 #### Examples POST
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/save_response<br/>
 body : {
@@ -62,8 +62,9 @@ body : {
 	}]
 }
 
-
-2. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/edit_qstn_response<br/>
+## /edit_qstn_response
+#### Examples POST
+1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/edit_qstn_response<br/>
 body : {
 	"user_id":"0123456789",
 	"answers": [{
