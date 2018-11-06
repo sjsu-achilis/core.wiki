@@ -43,6 +43,28 @@ body : {
 	}]
 }
 
+
+2. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/edit_qstn_response<br/>
+body : {
+	"user_id":"0123456789",
+	"answers": [{
+		"qid": "1",
+		"ans": true
+	},{
+		"qid": "2",
+		"ans": false
+	},{
+		"qid": "3",
+		"ans": true
+	},{
+		"qid": "4",
+		"ans": false
+	},{
+		"qid": "5",
+		"ans": false
+	}]
+}
+
 Note: When calling in a compose infrastructure use `achcore` instead of `ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000`
 
 ## get_max_metrics:
