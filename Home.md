@@ -34,10 +34,35 @@ userid, start_timestamp, end_timestamp, metric_label
     1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_max_metric?userid=2134225533&start_timestamp=2018-08-01&end_timestamp=2018-08-05&metric_label=heart_rate
 
 
+## /is_uid_available
+#### Params
+userid
+#### Examples GET
+1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/is_uid_available?userid=0000000000
+
 ## /get_questions
 #### Examples GET
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_questions
 
+## /get_sports
+#### Examples GET
+1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_sports
+
+## /register_user_info
+#### Examples POST
+1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/register_user_info<br/>
+body : {
+	"userid": "0000000000",
+	"name": "test0",
+	"email": "test0@test.com",
+	"role": "athlete",
+	"org": "SJSU",
+	"age": 21,
+	"gender": "M",
+	"height": "190",
+	"weight": "190",
+	"s_id": "1"
+}
 
 ## /save_response
 #### Examples POST
