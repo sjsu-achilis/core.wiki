@@ -22,7 +22,8 @@ userid
 ## /register_user_info
 #### Examples POST
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/register_user_info<br/>
-```body : {
+```
+post data : {
 	"userid": "0000000000",
 	"role": true,
 	"org": "SJSU",
@@ -31,7 +32,9 @@ userid
 	"height": "190",
 	"weight": "190",
 	"s_id": "1"
-}```
+}
+```
+role: true for athlete and false for coach
 
 ## /save_response
 #### Examples POST
