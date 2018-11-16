@@ -109,10 +109,10 @@ body : {
 ```
 ## /get_device_key
 #### Examples GET
-1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.comt:5000/get_device_key?userid=0000000000
+1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_device_key?userid=0000000000
 
 
 ## /get_injury_history
 #### Examples GET
-1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.comt:5000/get_injury_history?userid=2134225533
+1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_injury_history?userid=2134225533
 
