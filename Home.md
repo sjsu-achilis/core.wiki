@@ -11,9 +11,17 @@ userid
 #### Examples GET
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/is_uid_available?userid=0000000000
 
-## /get_questions
-#### Examples GET
-1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_questions
+## /login_info
+#### Examples POST
+1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/login_info<br/>
+```
+post data : {
+	"userid": "0000000000",
+	"name": "test0",
+	"email": "test0@test.com",
+	"password": "test1234"
+}
+```
 
 ## /get_sports
 #### Examples GET
@@ -35,6 +43,10 @@ post data : {
 }
 ```
 role: true for athlete and false for coach
+
+## /get_questions
+#### Examples GET
+1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_questions
 
 ## /save_response
 #### Examples POST
