@@ -112,6 +112,23 @@ body : {
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_device_key?userid=0000000000
 
 
+## /register_injury
+#### Examples POST
+1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/register_injury<br/>
+```
+body : {
+        "userid": "0000000000",
+        "date": "2018-11-15 23:06:00",
+        "region": "ankle",
+        "type": "overuse",
+        "location": "left",
+        "desc": "Left ankle sprain occurred during training. The athlete was performing ball drills and the injury occurred during lateral movement. Training session was for speed and lasted 2 mins prior to the injury."	
+
+}
+
+```
+NOTE: for current date keep the date field as null.
+
 ## /get_injury_history
 #### Examples GET
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_injury_history?userid=2134225533
