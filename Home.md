@@ -51,6 +51,7 @@ role: true for athlete and false for coach
 ## /save_response
 #### Examples POST
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/save_response<br/>
+```
 body : {
 	"user_id":"0123456789",
 	"answers": [{
@@ -70,10 +71,12 @@ body : {
 		"ans": false
 	}]
 }
+```
 
 ## /edit_qstn_response
 #### Examples POST
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/edit_qstn_response<br/>
+```
 body : {
 	"user_id":"0123456789",
 	"answers": [{
@@ -93,4 +96,23 @@ body : {
 		"ans": false
 	}]
 }
+```
+## /register_device_key
+#### Examples POST
+1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/register_device_key<br/>
+```
+body : {
+	"user_id": "0000000000",
+	"device_key": "1234"
+}
+
+```
+## /get_device_key
+#### Examples GET
+1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.comt:5000/get_device_key?userid=0000000000
+
+
+## /get_injury_history
+#### Examples GET
+1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.comt:5000/get_injury_history?userid=2134225533
 
