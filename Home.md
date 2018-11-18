@@ -23,6 +23,13 @@ post data : {
 }
 ```
 
+## /get_user_info
+#### Params
+userid
+#### Examples GET
+1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_user_info?userid=0000000000
+
+
 ## /get_sports
 #### Examples GET
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_sports
