@@ -24,10 +24,15 @@ post data : {
 ```
 
 ## /get_user_info
-#### Params
-userid
-#### Examples GET
-1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_user_info?userid=0000000000
+#### Examples POST
+1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_user_info<br/>
+```
+post data : {
+	"userid": "0000000000",
+	"password": "test1234"
+}
+```
+NOTE: response will be "user not registered" or "password invalid" or userinfo if sucess
 
 
 ## /get_sports
