@@ -91,19 +91,19 @@ body : {
 	"user_id":"0123456789",
 	"answers": [{
 		"qid": "1",
-		"ans": true
+		"ans": "true"
 	},{
 		"qid": "2",
-		"ans": false
+		"ans": "false"
 	},{
 		"qid": "3",
-		"ans": true
+		"ans": "true"
 	},{
 		"qid": "4",
-		"ans": false
+		"ans": "false"
 	},{
 		"qid": "5",
-		"ans": false
+		"ans": "false"
 	}]
 }
 ```
@@ -116,19 +116,19 @@ body : {
 	"user_id":"0123456789",
 	"answers": [{
 		"qid": "1",
-		"ans": true
+		"ans": "true"
 	},{
 		"qid": "2",
-		"ans": false
+		"ans": "false"
 	},{
 		"qid": "3",
-		"ans": true
+		"ans": "true"
 	},{
 		"qid": "4",
-		"ans": false
+		"ans": "false"
 	},{
 		"qid": "5",
-		"ans": false
+		"ans": "false"
 	}]
 }
 ```
