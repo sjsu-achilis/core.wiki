@@ -176,3 +176,30 @@ NOTE: for current date keep the date field as null.
 ## /get_question_response
 #### Examples GET
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_question_response?userid=2134225533
+
+## /post_event
+#### Examples POST
+1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/post_event<br/>
+```
+body : {
+	"userid": "dev1234",
+	"title": "test1",
+	"desc": "this is a test",
+	"start": {
+		"year": "2018",
+		"month": "11",
+		"day": "20",
+		"hours": "12",
+		"minutes":"00",
+		"seconds": "00"
+	},
+	"end":{
+		"year": "2018",
+		"month": "11",
+		"day": "20",
+		"hours": "12",
+		"minutes":"30",
+		"seconds": "00"
+	}
+}
+```
