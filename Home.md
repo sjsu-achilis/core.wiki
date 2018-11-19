@@ -40,6 +40,24 @@ userid
 #### Examples GET
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_user_info?userid=0000000000
 
+## /update_user_info
+#### Examples POST
+1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/update_user_info<br/>
+```
+post data : {   
+    "userid": "dev1234",
+    "name": "Freddie Flintoff",
+    "email": "flintoff@gmail.com",
+    "weight": 200,
+    "gender": "M",
+    "age": 30,
+    "height": 190,
+    "role": false,
+    "organization": "SJSU",
+    "sport_id": "1"
+}
+```
+
 ## /get_sports
 #### Examples GET
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_sports
