@@ -203,3 +203,7 @@ body : {
 	}
 }
 ```
+
+## /get_event
+#### Examples GET
+1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_event?userid=dev1234
