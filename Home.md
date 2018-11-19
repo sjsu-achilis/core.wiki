@@ -157,7 +157,8 @@ body : {
         "region": "ankle",
         "type": "overuse",
         "location": "left",
-        "desc": "Left ankle sprain occurred during training. The athlete was performing ball drills and the injury occurred during lateral movement. Training session was for speed and lasted 2 mins prior to the injury."	
+        "desc": "Left ankle sprain occurred during training. The athlete was performing ball drills and the injury occurred during lateral movement. Training session was for speed and lasted 2 mins prior to the injury.",
+        "intensity": 8
 
 }
 
