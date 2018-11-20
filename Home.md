@@ -207,3 +207,25 @@ body : {
 ## /get_event
 #### Examples GET
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_event?userid=dev1234
+
+## /register_app_instance
+#### Examples POST
+1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/register_app_instance<br/>
+```
+body: {
+       "userid": "1234",
+       "appid": "223234242424242",
+}
+```
+
+## /register_coach_student
+#### Examples POST
+1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/register_coach_student<br/>
+```
+body: {
+	"userid": "dev1234",
+	"type_id": 1,
+	"athlete_ids": ["2134225533","1342252213","1673662323","9978656676","1414252511"]
+}
+```
+
