@@ -218,6 +218,11 @@ body: {
 }
 ```
 
+## /get_coach_types
+#### Examples GET
+1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_coach_types
+
+
 ## /register_coach_student
 #### Examples POST
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/register_coach_student<br/>
