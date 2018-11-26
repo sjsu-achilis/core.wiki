@@ -223,6 +223,12 @@ body: {
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_coach_types
 
 
+## /get_athelete_ids
+#### Params
+coachid   <<--this is same as userid
+#### Examples GET
+1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_athelete_ids?coachid=0000000000
+
 ## /register_coach_student
 #### Examples POST
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/register_coach_student<br/>
@@ -234,10 +240,5 @@ body: {
 }
 ```
 
-## /is_uid_available
-#### Params
-coachid   <<--this is same as userid
-#### Examples GET
-1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_athelete_ids?coachid=0000000000
 
 
