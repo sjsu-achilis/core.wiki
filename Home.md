@@ -23,9 +23,6 @@ post data : {
 }
 ```
 
-## /get_user_info
-#### Examples POST
-1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_user_info<br/>
 ```
 post data : {
 	"userid": "0000000000",
