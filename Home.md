@@ -224,7 +224,7 @@ body: {
 #### Params
 coachid   <<--this is same as userid
 #### Examples GET
-1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_athelete_ids?coachid=0000000000
+1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_athelete_ids?coachid=dev1234
 
 ## /register_coach_student
 #### Examples POST
@@ -236,6 +236,11 @@ body: {
 	"athlete_ids": ["2134225533","1342252213","1673662323","9978656676","1414252511"]
 }
 ```
+## /get_athletes_for_coach
+#### Params
+coachid   <<--this is same as userid
+#### Examples GET
+1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_athletes_for_coach?coachid=dev1234
 
 
 
