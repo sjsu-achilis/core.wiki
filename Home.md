@@ -6,12 +6,14 @@ Welcome to the core wiki!
 http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000
 
 ## /is_uid_available
+Use this api to check if a userid can be used to register
 #### Params
 userid
 #### Examples GET
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/is_uid_available?userid=0000000000
 
 ## /login_info
+use this api to signup a user
 #### Examples POST
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/login_info<br/>
 ```
@@ -23,10 +25,12 @@ post data : {
 }
 ```
 ## /get_sports
+use this api to get the available sports to choose from
 #### Examples GET
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_sports
 
 ## /register_user_info
+use this to register user info data after signup
 #### Examples POST
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/register_user_info<br/>
 ```
@@ -44,6 +48,7 @@ post data : {
 role: true for athlete and false for coach
 
 ## /update_user_info
+use this to update user info data
 #### Examples POST
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/update_user_info<br/>
 ```
@@ -61,12 +66,7 @@ post data : {
 }
 ```
 ## /get_user_info
-#### Params
-userid
-#### Examples GET
-1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_user_info?userid=0000000000
-
-
+use this to login and get user info data
 #### Examples POST : Use this for login
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_user_info
 ```
@@ -77,12 +77,18 @@ post data : {
 ```
 <b>NOTE:</b> response will be "user not registered" or "password invalid" or userinfo if sucess
 
+#### Params
+userid
+#### Examples GET: use this to get data after login
+1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_user_info?userid=0000000000
+
 
 ## /get_questions
 #### Examples GET
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_questions
 
 ## /save_response
+use this to save response to questionaire
 #### Examples POST
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/save_response<br/>
 ```
@@ -108,6 +114,7 @@ body : {
 ```
 
 ## /edit_qstn_response
+use this to edit questionire data
 #### Examples POST
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/edit_qstn_response<br/>
 ```
@@ -177,6 +184,7 @@ NOTE: for current date keep the date field as null.
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_question_response?userid=2134225533
 
 ## /post_event
+use this to register a calander event
 #### Examples POST
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/post_event<br/>
 ```
