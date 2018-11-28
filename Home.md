@@ -248,5 +248,22 @@ userid, start_date, end_date    << -- > The date format is MM-DD-YYYY
 #### Examples GET
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_daily_health_data?userid=2134225533&start_date=10-29-2015&end_date=11-15-2015
 
+## /add_day_data
+#### Examples POST
+1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/add_day_data<br/>
+```
+body: {
+	"date":"11-27-2018",
+	"userid": "dev1234",
+	"type": "steps",
+	"value": "2045",
+	"add_type": "once"
+}
+```
+IMPORTANT: the data format should be following:
+
+date: mm-dd-yyyy
+type: should be any of these 9 types --> calories, steps, floors, distance, minutes_sitting, minutes_of_slow_activity, minutes_of_moderate_activity, minutes_of_intense_activity, calories_activty
+add_type: "once" for once in a day update. "increment" for many times in a day update like calories
 
 
