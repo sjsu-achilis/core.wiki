@@ -22,8 +22,6 @@ post data : {
 	"password": "test1234"
 }
 ```
-NOTE: response will be "user not registered" or "password invalid" or userinfo if sucess
-
 ## /get_sports
 #### Examples GET
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_sports
@@ -77,6 +75,7 @@ post data : {
 	"password": "test1234"
 }
 ```
+<b>NOTE:</b> response will be "user not registered" or "password invalid" or userinfo if sucess
 
 
 ## /get_questions
