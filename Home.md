@@ -242,5 +242,11 @@ coachid   <<--this is same as userid
 #### Examples GET
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_athletes_for_coach?coachid=dev1234
 
+## /get_daily_health_data
+#### Params
+userid, start_date, end_date    << -- > The date format is MM-DD-YYYY
+#### Examples GET
+1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_daily_health_data?userid=2134225533&start_date=10-29-2015&end_date=11-15-2015
+
 
 
