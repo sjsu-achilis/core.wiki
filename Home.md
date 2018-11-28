@@ -260,10 +260,10 @@ body: {
 	"add_type": "once"
 }
 ```
-IMPORTANT: the data format should be following:
+<b>IMPORTANT</b>: the data format should be following:
 
-date: mm-dd-yyyy<br/>
-type: should be any of these 9 types --> calories, steps, floors, distance, minutes_sitting, minutes_of_slow_activity, minutes_of_moderate_activity, minutes_of_intense_activity, calories_activty<br/>
-add_type: "once" for once in a day update. "increment" for many times in a day update like calories<br/>
+<b>date</b>: mm-dd-yyyy<br/>
+<b>type</b>: should be any of these 9 types --> calories, steps, floors, distance, minutes_sitting, minutes_of_slow_activity, minutes_of_moderate_activity, minutes_of_intense_activity, calories_activty<br/>
+<b>add_type</b>: "once" for once in a day update. "increment" for many times in a day update like calories<br/>
 
 
