@@ -273,7 +273,7 @@ body: {
 <b>IMPORTANT</b>: the data format should be following:
 
 <b>date</b>: mm-dd-yyyy<br/>
-<b>type</b>: should be any of these 9 types --> calories, steps, floors, distance, minutes_sitting, minutes_of_slow_activity, minutes_of_moderate_activity, minutes_of_intense_activity, calories_activty<br/>
+<b>type</b>: should be any of these 9 types --> calories (in cal), steps, floors, distance (in meters), minutes_sitting, minutes_of_slow_activity, minutes_of_moderate_activity, minutes_of_intense_activity, calories_activty (in cal)<br/>
 <b>add_type</b>: "once" for once in a day update. "increment" for many times in a day update like calories<br/>
 
 
