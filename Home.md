@@ -285,7 +285,7 @@ body: {
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/register_session_info<br/>
 ```
 body: {
-	"userid":"dev1234",
+	"userid":"2134225533",
 	"date":"",
 	"start":"09:00:00",
 	"end":"09:45:30",
