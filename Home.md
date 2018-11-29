@@ -276,4 +276,41 @@ body: {
 <b>type</b>: should be any of these 9 types --> calories (in cal), steps, floors, distance (in meters), minutes_sitting, minutes_of_slow_activity, minutes_of_moderate_activity, minutes_of_intense_activity, calories_activty (in cal)<br/>
 <b>add_type</b>: "once" for once in a day update. "increment" for many times in a day update like calories<br/>
 
+## /get_session_questions
+#### Examples GET
+1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_session_questions
 
+## /register_session_info
+#### Examples POST
+1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/register_session_info<br/>
+```
+body: {
+	"userid":"dev1234",
+	"date":"",
+	"start":"09:00:00",
+	"end":"09:45:30",
+	"answers": [{
+		"q_id":"0",
+		"val":"6"
+	},{
+		"q_id":"1",
+		"val":"6"
+	},{
+		"q_id":"2",
+		"val":"6"
+	},{
+		"q_id":"3",
+		"val":"6"
+	},{
+		"q_id":"4",
+		"val":"6"
+	},{
+		"q_id":"5",
+		"val":"6"
+	},{
+		"q_id":"6",
+		"val":"6"
+	}]
+}
+```
+<b>IMP:</b> date can be blank or "mm-dd-yyyy". Start and end is in format H:M:S. val should always be an integer from 1-10
