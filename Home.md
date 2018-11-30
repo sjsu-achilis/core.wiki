@@ -320,3 +320,45 @@ body: {
 userid, start_date, end_date    << -- > The date format is MM-DD-YYYY
 #### Examples GET
 1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_session_info?userid=2134225533&start_date=06-07-2015&end_date=07-07-2015
+
+## /get_session_id
+#### Params
+userid, date   << -- > The date format is MM-DD-YYYY
+#### Examples GET
+1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_session_id?userid=2134225533&date=07-07-2015
+
+## /update_session_info
+#### Examples POST
+1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/update_session_info<br/>
+```
+body: {
+	"userid":"2134225533",
+	"session_id":61,
+	"date":"07-07-2015",
+	"start":"10:00:00",
+	"end":"11:45:30",
+	"answers": [{
+		"q_id":"0",
+		"val":"5"
+	},{
+		"q_id":"1",
+		"val":"7"
+	},{
+		"q_id":"2",
+		"val":"6"
+	},{
+		"q_id":"3",
+		"val":"8"
+	},{
+		"q_id":"4",
+		"val":"6"
+	},{
+		"q_id":"5",
+		"val":"6"
+	},{
+		"q_id":"6",
+		"val":"10"
+	}]
+}
+```
+<b>IMP:</b> date can be blank or "mm-dd-yyyy". Start and end is in format H:M:S. val should always be an integer from 1-10
