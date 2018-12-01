@@ -367,4 +367,4 @@ body: {
 #### Params
 userid, start_date   << -- > The date format is MM-DD-YYYY
 #### Examples GET
-1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_forecast?userid=2134225533&date=05-08-2016
+1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_forecast?userid=2134225533&start_date=05-08-2016
