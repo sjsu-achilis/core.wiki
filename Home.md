@@ -362,3 +362,9 @@ body: {
 }
 ```
 <b>IMP:</b> date can be blank or "mm-dd-yyyy". Start and end is in format H:M:S. val should always be an integer from 1-10
+
+## /get_forecast
+#### Params
+userid, start_date   << -- > The date format is MM-DD-YYYY
+#### Examples GET
+1. http://ec2-54-201-123-10.us-west-2.compute.amazonaws.com:5000/get_forecast?userid=2134225533&date=05-08-2016
