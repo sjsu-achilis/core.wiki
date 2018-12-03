@@ -21,7 +21,7 @@
 1. /post_event: use this to register a calander event
 2. /get_event: use this to get saved event
 
-## Register metrics, session and injury data.
+## Register and update metrics, session and injury data.
 1. /add_day_data: used to add aggregate body data
 2. /get_session_questions: get the questions to ask after training session
 3. /register_session_info: register training info data
